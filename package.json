@@ -1,0 +1,28 @@
+{
+  "name": "onion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "check": "biome check --write .",
+    "dev:api": "bun --cwd apps/api start:dev",
+    "dev:web": "bun --cwd apps/web dev",
+    "build:api": "bun --cwd apps/api build",
+    "build:web": "bun --cwd apps/web build",
+    "test:api": "bun --cwd apps/api test"
+  },
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.11",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {}
+}
